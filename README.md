@@ -96,7 +96,7 @@ FileManagerPro/
 
 ---
 
-## 👩‍💻 Done By
+## Done By
 Aadish Jain
 24BAI10559
 
