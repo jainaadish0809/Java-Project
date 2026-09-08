@@ -18,7 +18,7 @@ The system is designed using Object-Oriented Programming (OOP) principles and im
 - 📁 List all files in a directory  
 - 🔍 Search for a file in a directory  
 - 🪵 Error logging system (error_log.txt)  
-- ⚠️ Exception handling for safe execution  
+- ⚠️ Exception handling for safe execution
 
 ---
 
@@ -98,6 +98,6 @@ FileManagerPro/
 
 ## Done By
 Aadish Jain
-24BAI10559
+(24BAI10559)
 
 
