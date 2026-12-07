@@ -1,7 +1,7 @@
 # 📁 File Management System (Java)
 
 ## 📌 Project Overview
-This project is a console-based File Management System developed in Java.  
+This project is a console based File Management System developed in Java.  
 It allows users to perform various file and directory operations such as creating, deleting, reading, writing, and searching files.
 
 The system is designed using Object-Oriented Programming (OOP) principles and implements File I/O handling, exception handling, and modular architecture to ensure robustness and usability.
